@@ -1,0 +1,15 @@
+# Large dataset folder (do not commit)
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
